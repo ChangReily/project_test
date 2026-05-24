@@ -40,6 +40,11 @@
 - Retry on: `[429, 500, 502, 503, 504]`, `backoff_factor=1.5`
 - Default `--retries 3`, configurable via CLI argument
 
+## Workflow
+
+- **Never commit directly to `main`**. All changes must go through a Pull Request.
+- Create a feature branch (e.g., `feat/...`, `fix/...`), push it, and open a PR for review before merging.
+
 ## CSV Output
 
 - Encoding: `utf-8-sig` (UTF-8 with BOM for Excel compatibility)
